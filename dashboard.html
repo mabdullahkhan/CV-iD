@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadProfile()">
+<div class="container">
+<nav>
+<div class="logo">CV-iD Dashboard</div>
+<a class="btn" href="profile.html">Public Profile</a>
+</nav>
+
+<div class="dashboard-grid">
+<div class="card">
+<h3>Basic Info</h3>
+<input id="name" placeholder="Name">
+<input id="headline" placeholder="Headline">
+<textarea id="education" placeholder="Education"></textarea>
+<textarea id="experience" placeholder="Experience"></textarea>
+</div>
+
+<div class="card">
+<h3>Professional Details</h3>
+<textarea id="skills" placeholder="Skills"></textarea>
+<textarea id="projects" placeholder="Projects"></textarea>
+<textarea id="certificates" placeholder="Certificates"></textarea>
+<input id="email" placeholder="Email">
+<input id="linkedin" placeholder="LinkedIn">
+<input id="github" placeholder="GitHub">
+<button class="btn" onclick="saveProfile()">Save Profile</button>
+</div>
+</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
